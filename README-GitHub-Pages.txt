@@ -1,6 +1,6 @@
-Pingala Software website v18 (LIVE version)
+Pingala Software website v19 (LIVE version)
 ===========================================
-Use this version only for pingalasoftware.com. It is open to Google.
+Use this version only for www.pingalasoftware.com. It is open to Google.
 Use the DEMO version for pingalademosite.netlify.app.
 
 PART 1: UPLOAD (does not change the current site)
@@ -13,7 +13,7 @@ PART 1: UPLOAD (does not change the current site)
 5. Open https://yourusername.github.io and test the site.
 
 PART 2: MOVE THE DOMAIN (only after testing)
-1. Settings > Pages > Custom domain: pingalasoftware.com, Save.
+1. Settings > Pages > Custom domain: www.pingalasoftware.com, Save. (pingalasoftware.com will forward to it.)
 2. Cloudflare > DNS > Records: take a screenshot of the full list first.
 3. Delete only the A, AAAA or CNAME records for pingalasoftware.com (@) and www. Leave MX and TXT alone (email).
 4. Add, each set to "DNS only" (grey cloud):
@@ -23,7 +23,7 @@ PART 2: MOVE THE DOMAIN (only after testing)
    A      @    185.199.111.153
    CNAME  www  yourusername.github.io
 5. Settings > Pages: tick "Enforce HTTPS" when it becomes available (can take up to 24 hours).
-6. Submit https://pingalasoftware.com/sitemap.xml in Google Search Console.
+6. Submit https://www.pingalasoftware.com/sitemap.xml in Google Search Console.
 To go back: restore the old records from the screenshot.
 
 Good to know

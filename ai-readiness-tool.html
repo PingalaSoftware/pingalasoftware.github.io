@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, indexifembedded">
+<base target="_top">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pingala AI readiness assessment</title>
+<meta name="description" content="Free AI readiness assessment from Pingala Software. Answer 24 questions across six areas and see your AI maturity stage, your biggest gaps and the first step to take AI from pilots to production.">
+<link rel="canonical" href="https://pingalasoftware.com/en/ai-readiness-assessment/">
+<meta property="og:title" content="AI Readiness Assessment | Pingala Software">
+<meta property="og:description" content="See how close you are to running AI and agents in production. Six areas, instant results.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pingalasoftware.com/en/ai-readiness-assessment/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://pingalasoftware.com/"},{"@type":"ListItem","position":2,"name":"AI readiness assessment","item":"https://pingalasoftware.com/en/ai-readiness-assessment/"}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Is the AI readiness assessment free?","acceptedAnswer":{"@type":"Answer","text":"Yes. The assessment and the results you see on screen are free."}},
+{"@type":"Question","name":"How long does it take?","acceptedAnswer":{"@type":"Answer","text":"It has 24 questions across six areas and takes about 7 minutes."}},
+{"@type":"Question","name":"What happens to my details?","acceptedAnswer":{"@type":"Answer","text":"We use them to prepare your results and, with your permission, to follow up. We do not sell or share them."}},
+{"@type":"Question","name":"Is this a formal audit?","acceptedAnswer":{"@type":"Answer","text":"No. It is a self-assessment based on your answers. It shows where to look first; a review with our engineers goes deeper."}}]}]}</script>
+<style>
+:root{color-scheme:light;--navy:#01002A;--navy2:#0D0B3D;--navy3:#24225A;--cyan:#00FCFF;--blue:#2B64FC;--bd:#1F4FD8;--violet:#A100FE;--alt:#F5F6FA;--line:#E4E5EE;--ink:#01002A;--muted:#5F5C7A;--err:#C0262D}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Readex Pro",Inter,sans-serif;font-weight:500;line-height:1.12;margin:0;letter-spacing:-.01em}
+p{margin:0}a{color:var(--bd)}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:20px}@media(min-width:1024px){.wrap{padding-inline:40px}}
+.eb{font-size:12px;line-height:16px;letter-spacing:.14em;font-weight:600;text-transform:uppercase;color:var(--bd);margin:0 0 14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:8px;font:600 15px Inter,sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer;background:var(--bd);color:#fff;transition:background-color .15s}
+.btn:hover{background:#1a43b8}.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.ghost{background:transparent;border-color:#4A4880;color:#fff}.btn.ghost:hover{border-color:#7FA2FF}
+.link{background:none;border:0;color:var(--muted);font:500 15px Inter,sans-serif;cursor:pointer;min-height:44px;padding:0 4px;text-decoration:underline;text-underline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--bd);outline-offset:2px}
+.navy a:focus-visible,.navy button:focus-visible,.navy input:focus-visible{outline-color:var(--cyan)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a href="#app" class="skip" target="_self">Skip to the assessment</a>
+<style>
+.skip{position:absolute;left:-9999px;top:8px;background:#fff;color:var(--ink);padding:8px 14px;border-radius:6px;z-index:9}.skip:focus{left:12px}
+.hero{background:var(--navy);color:#fff;padding:72px 0 88px;position:relative;overflow:hidden}
+.hero .wrap{display:grid;gap:40px;align-items:center}@media(min-width:960px){.hero .wrap{grid-template-columns:1.15fr 1fr}}
+.hero .eb{color:var(--cyan)}
+.hero h1{font-size:clamp(34px,4.6vw,54px)}
+.hero .lede{font-size:18px;color:#D8D7E8;max-width:580px;margin-top:20px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 26px;margin:26px 0 30px;padding:0;list-style:none;color:#B8B6D0;font-size:15px}
+.facts li{display:flex;gap:8px;align-items:center}.facts svg{color:var(--cyan);flex:none}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.art{max-width:460px;width:100%;margin-inline:auto}
+.art .ln{stroke:#2B2970}.art .dt{fill:var(--cyan);animation:pulse 3.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.art .sh{fill:rgba(0,252,255,.08);stroke:var(--cyan);stroke-width:2;stroke-linejoin:round;animation:breathe 6s ease-in-out infinite;transform-origin:230px 230px}
+@keyframes pulse{50%{opacity:.5;transform:scale(1.35)}}@keyframes breathe{50%{transform:scale(1.06)}}
+</style>
+<header class="hero navy">
+ <div class="wrap">
+  <div>
+   <p class="eb">AI readiness assessment</p>
+   <h1>AI readiness assessment: from pilots to production</h1>
+   <p class="lede">Generic readiness checks ask about strategy and data. This one also tests what it takes to ship AI that holds up: integration, engineering practice and AI agents.</p>
+   <ul class="facts">
+    <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2 21 7v10l-9 5-9-5V7z"/></svg>Six areas</li>
+    <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>24 questions, about 7 minutes</li>
+    <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 6 9 17l-5-5"/></svg>Results on screen, free</li>
+   </ul>
+   <div class="cta"><a class="btn" href="#app" target="_self">Start the assessment</a><a class="btn ghost" href="#areas" target="_self">See what it measures</a></div>
+  </div>
+  <svg class="art" viewBox="0 0 460 460" aria-hidden="true">
+   <g id="artGrid"></g>
+   <polygon class="sh" points="230,92 352,175 330,300 230,350 140,290 120,170"/>
+   <g id="artDots"></g>
+  </svg>
+ </div>
+</header>
+
+<style>
+.appsec{background:var(--alt);padding:72px 0}
+.appsec .wrap{display:grid;gap:24px;align-items:start}@media(min-width:960px){.appsec .wrap{grid-template-columns:minmax(0,1fr) 380px}}
+#panel{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px;min-height:520px;box-shadow:0 24px 60px -30px rgba(1,0,42,.25)}
+@media(min-width:720px){#panel{padding:44px}}
+#panel.fade{animation:fade .35s ease-out}@keyframes fade{from{opacity:0;transform:translateY(8px)}}
+.side{background:var(--navy);color:#fff;border-radius:20px;padding:24px;order:-1}
+@media(min-width:960px){.side{order:0;position:sticky;top:24px}}
+.side h2{font-size:20px}.side p{color:#B8B6D0;font-size:14px;margin-top:4px}
+#radar{width:100%;max-width:300px;display:block;margin:10px auto 4px}
+.prog{height:6px;border-radius:99px;background:#24225A;overflow:hidden;margin-top:14px}.prog i{display:block;height:100%;width:0;background:var(--cyan);transition:width .4s}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;margin-top:16px;font-size:13px;color:#D8D7E8}.legend span b{color:var(--cyan);font-weight:600;margin-left:4px}
+.top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--muted);font-weight:500;padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:26px}
+.q{font-size:clamp(22px,2.4vw,30px)}.hint{color:var(--muted);margin-top:8px}
+.kick{font-size:13px;font-weight:600;color:var(--bd);margin:0 0 10px}
+.ver{display:grid;gap:16px;margin-top:28px}@media(min-width:640px){.ver{grid-template-columns:1fr 1fr}}
+.opt{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:#fff;border:1.5px solid #D5D6E3;border-radius:12px;padding:14px 16px;min-height:56px;font:500 16px Inter,sans-serif;color:var(--ink);cursor:pointer;transition:border-color .15s,background-color .15s}
+.opt:hover{border-color:var(--bd)}
+.opt[aria-checked=true]{border-color:var(--bd);background:#EEF2FF}
+.ver .opt{flex-direction:column;align-items:flex-start;gap:6px;padding:22px}.ver .opt.rec{border-color:var(--bd)}
+.ver small{font-size:12px;letter-spacing:.08em;font-weight:600;color:var(--muted)}.ver .rec small{color:var(--bd)}
+.ver b{font:500 24px "Readex Pro",sans-serif}.ver span{color:var(--muted);font-weight:400;font-size:15px}.ver em{font-style:normal;color:var(--bd);font-weight:600;margin-top:6px}
+.k{flex:none;width:30px;height:30px;border-radius:8px;background:var(--alt);display:grid;place-items:center;font-size:13px;font-weight:600;color:var(--muted)}
+.opt[aria-checked=true] .k{background:var(--bd);color:#fff}
+.opts{display:grid;gap:10px;margin-top:26px}.opts.two{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.scale{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:26px}
+.scale .opt{flex-direction:column;justify-content:center;gap:6px;text-align:center;padding:12px 4px;font-size:13px;min-height:88px}
+.scale .opt b{font:500 20px "Readex Pro",sans-serif}
+@media(max-width:520px){.scale{grid-template-columns:1fr}.scale .opt{flex-direction:row;justify-content:flex-start;min-height:52px;font-size:15px;text-align:left;padding:10px 16px}.scale .opt b{width:24px}}
+.pct{margin-top:30px}.pct output{font:500 48px "Readex Pro",sans-serif;color:var(--bd)}
+.pct input{width:100%;accent-color:var(--bd);height:32px}.ends{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+.nav2{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:34px;flex-wrap:wrap}
+.field{display:block;font-weight:600;font-size:14px;margin-top:22px}
+.field input{display:block;width:100%;margin-top:8px;height:50px;border:1.5px solid #D5D6E3;border-radius:10px;padding:0 14px;font:16px Inter,sans-serif;color:var(--ink)}
+.field input:focus{border-color:var(--bd);outline:none;box-shadow:0 0 0 3px rgba(31,79,216,.18)}
+.why{background:var(--alt);border-radius:10px;padding:12px 16px;color:var(--muted);font-size:15px;margin-top:16px}
+.consent{display:flex;gap:10px;align-items:flex-start;margin-top:18px;font-size:14px;color:var(--muted)}.consent input{width:20px;height:20px;margin-top:2px;accent-color:var(--bd);flex:none}
+.err{color:var(--err);font-size:14px;font-weight:500;margin-top:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip{border:1.5px solid #D5D6E3;background:#fff;border-radius:99px;padding:0 16px;min-height:42px;font:500 14px Inter,sans-serif;color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.bar{height:10px;border-radius:99px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--bd);border-radius:99px}
+.res{display:grid;gap:34px}
+.rhero{display:grid;gap:24px;align-items:center}@media(min-width:640px){.rhero{grid-template-columns:150px 1fr}}
+.ring{position:relative;width:150px;height:150px}.ring svg{transform:rotate(-90deg)}.ring b{position:absolute;inset:0;display:grid;place-items:center;font:500 44px "Readex Pro",sans-serif}
+.ladder{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin-top:16px}
+.ladder span{font-size:12px;font-weight:600;text-align:center;padding:8px 2px;background:var(--alt);color:var(--muted);border-radius:6px}.ladder span.on{background:var(--bd);color:#fff}
+.arow{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1.4fr) 88px;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.arow em{font-style:normal;font-size:13px;font-weight:600;text-align:right}
+@media(max-width:560px){.arow{grid-template-columns:1fr 80px}.arow .bar{grid-column:1/-1;order:3}}
+.gaps{display:grid;gap:12px}@media(min-width:760px){.gaps{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.gap{border:1px solid var(--line);border-radius:14px;padding:18px;display:grid;gap:8px;align-content:start;font-size:15px;color:var(--muted)}
+.gap small{font-size:12px;font-weight:600;color:var(--bd);letter-spacing:.06em}
+.need{background:var(--navy);color:#D8D7E8;border-radius:16px;padding:26px;display:grid;gap:10px}.need h3{color:#fff;font-size:24px}.need a{color:var(--cyan)}
+.brief{border:1.5px dashed var(--bd);border-radius:14px;padding:20px;display:grid;gap:12px;font-size:15px}.brief h4{font-size:15px;margin-bottom:4px}.brief ol,.brief ul{margin:0;padding-left:20px}
+.foot{font-size:13px;color:var(--muted)}
+@media print{.hero,.areas,.stages,.talk,.faq,.side,.noprint,.skip{display:none!important}#panel{border:0;box-shadow:none;padding:0}.appsec{background:#fff;padding:0}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+<main>
+<section class="appsec" id="app" aria-label="The assessment">
+ <div class="wrap">
+  <div id="panel" aria-live="polite"></div>
+  <aside class="side navy" aria-label="Your readiness profile">
+   <h2 id="sideT">Your AI readiness profile</h2>
+   <p id="sideP">Fills in as you answer.</p>
+   <svg id="radar" viewBox="0 0 300 300" role="img" aria-label="Radar chart of your scores across six areas"></svg>
+   <div class="prog"><i id="prog"></i></div>
+   <div class="legend" id="legend"></div>
+  </aside>
+ </div>
+</section>
+
+<style>
+.areas{padding:80px 0}
+.areas h2,.stages h2,.faq h2{font-size:clamp(28px,3.2vw,40px);max-width:760px}
+.areas .lead{color:var(--muted);font-size:17px;max-width:680px;margin-top:14px}
+.agrid{display:grid;gap:16px;margin-top:40px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.acard{border:1px solid var(--line);border-radius:16px;padding:24px;display:grid;gap:10px;align-content:start;transition:border-color .15s,transform .15s}
+.acard:hover{border-color:var(--bd);transform:translateY(-2px)}
+.ico{width:44px;height:44px;border-radius:12px;background:#EEF2FF;color:var(--bd);display:grid;place-items:center}
+.acard h3{font-size:19px}.acard p{color:var(--muted);font-size:15px}
+.acard .tag{font-size:13px;font-weight:600;color:var(--bd)}
+</style>
+<section class="areas" id="areas">
+ <div class="wrap">
+  <p class="eb">What it measures</p>
+  <h2>Six areas that decide whether AI reaches production</h2>
+  <p class="lead">Each area gets its own score. Together they show where AI work is likely to stall, and what to fix first.</p>
+  <div class="agrid" id="agrid"></div>
+ </div>
+</section>
+
+<style>
+.stages{background:var(--alt);padding:80px 0}
+.steps{display:grid;gap:12px;margin-top:40px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.step{background:#fff;border-radius:16px;padding:24px;display:grid;gap:10px;align-content:start;border:1px solid var(--line)}
+.step .lvl{display:flex;gap:4px}.step .lvl i{height:6px;flex:1;border-radius:99px;background:var(--line)}.step .lvl i.on{background:var(--bd)}
+.step h3{font-size:20px}.step p{color:var(--muted);font-size:15px}.step small{font-weight:600;color:var(--bd);font-size:13px}
+</style>
+<section class="stages">
+ <div class="wrap">
+  <p class="eb">Your result</p>
+  <h2>Four stages, from exploring to AI-native</h2>
+  <div class="steps" id="steps"></div>
+ </div>
+</section>
+
+<style>
+.talk{background:var(--bd);color:#fff;padding:72px 0}
+.talk .wrap{display:grid;gap:24px;align-items:center}@media(min-width:900px){.talk .wrap{grid-template-columns:1.4fr auto}}
+.talk h2{font-size:clamp(28px,3.2vw,40px)}.talk p{color:#DCE5FF;margin-top:12px;font-size:17px;max-width:640px}
+.talk .btn{background:#fff;color:var(--navy)}.talk .btn:hover{background:#EEF2FF}
+.talk a:focus-visible{outline-color:#fff}
+</style>
+<section class="talk">
+ <div class="wrap">
+  <div>
+   <h2>Rather talk it through with an engineer?</h2>
+   <p>Tell us where your AI work is stuck. We will look at it with you and suggest a practical next step. Email saleslead@pingalasoftware.com</p>
+  </div>
+  <a class="btn" href="/en/contact/">Talk to us</a>
+ </div>
+</section>
+
+<style>
+.faq{padding:80px 0}
+.faq .list{margin-top:32px;border-top:1px solid var(--line);max-width:880px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:20px 0;font:500 18px "Readex Pro",sans-serif}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:24px;color:var(--bd);flex:none}.faq details[open] summary::after{content:"–"}
+.faq details p{color:var(--muted);padding:0 0 20px;max-width:720px}
+</style>
+<section class="faq">
+ <div class="wrap">
+  <p class="eb">FAQs</p>
+  <h2>Questions about the AI readiness assessment</h2>
+  <div class="list">
+   <details><summary>Is the AI readiness assessment free?</summary><p>Yes. The assessment and the results you see on screen are free.</p></details>
+   <details><summary>How long does it take?</summary><p>It has 24 questions across six areas and takes about 7 minutes. Your progress is saved in your browser, so you can come back to it.</p></details>
+   <details><summary>Who is it for?</summary><p>CIOs, CTOs, data leaders and business heads who are planning AI, running pilots, or trying to take AI and agents into production.</p></details>
+   <details><summary>What happens to my details?</summary><p>We use them to prepare your results and, with your permission, to follow up. We do not sell or share them.</p></details>
+   <details><summary>Is this a formal audit?</summary><p>No. It is a self-assessment based on your answers. It shows where to look first; a review with our engineers goes deeper.</p></details>
+   <details><summary>Can I take it again?</summary><p>Yes. Choose Start again on your results to reset it, for example after a quarter of work, to see how your profile has moved.</p></details>
+  </div>
+ </div>
+</section>
+</main>
+
+<script>
+{
+/* ============ CONTENT ============
+   type: s = 1–5 scale, c = choice [label, score 0–4], p = percent slider (higher is better), m = checklist
+   q:true = also in the quick version. svc = Pingala service to recommend (match to the live service pages). */
+const AREAS=[
+ {n:'Strategy and use cases',k:'Strategy',svc:'AI Consulting',u:'/en/services/ai-consulting/',
+  d:'Whether AI is tied to business goals, with prioritised use cases, owners and a way to measure return.',
+  cost:'AI spend spreads across experiments that never prove their value.',
+  step:'Pick two use cases with a clear owner, a baseline and a measure of success.',
+  ask:'Which two AI use cases would your leadership fund tomorrow, and how would they measure success?',
+  i:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
+  Q:[
+  {t:'s',q:1,x:'How clearly is AI tied to business goals your leadership already tracks?',l:['Not at all','Loosely','Partly','Mostly','Directly']},
+  {t:'c',q:1,x:'How many AI use cases have you prioritised, with an owner and a measure of success?',o:[['None yet',0],['Ideas, but nothing prioritised',1],['One or two, with owners',3],['A ranked list, reviewed regularly',4]]},
+  {t:'c',x:'Who sponsors AI at leadership level?',o:[['Nobody yet',0],['Interested leaders, no formal sponsor',1],['One business or IT leader',3],['Business and technology leaders together',4]]},
+  {t:'s',x:'How well can you estimate the return on an AI use case before you build it?',l:['Not at all','Rough guess','Partly','Mostly','With confidence']}]},
+ {n:'Data foundations',k:'Data',svc:'AI Consulting',u:'/en/services/ai-consulting/',
+  d:'Whether the data an AI use case needs is reachable, trusted, owned and ready, including documents and other unstructured content.',
+  cost:'AI is only as good as the data behind it, so results disappoint and trust drops.',
+  step:'Fix access and quality for the data behind your first priority use case.',
+  ask:'For your top use case, who owns the data it needs, and how clean is it?',
+  i:'<ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/>',
+  Q:[
+  {t:'s',q:1,x:'How easily can teams get to the data an AI use case needs?',l:['Very hard','Hard','With effort','Mostly easy','On demand']},
+  {t:'c',q:1,x:'How much do you trust the quality of your core business data?',o:[['Little trust, many known issues',0],['Trusted in some systems',1],['Mostly trusted, with known owners',3],['Measured and monitored',4]]},
+  {t:'m',x:'Which of these do you have today?',h:'Select all that apply.',o:['A central data platform or lakehouse','Named owners for key datasets','A data catalogue or documentation','Access controls by role','A way to use documents, email and chat content']},
+  {t:'c',two:1,x:'Where does most of your business data live?',o:[['Spreadsheets and email',0],['Separate business applications',1],['Applications plus a warehouse',3],['A governed, shared platform',4]]}]},
+ {n:'Platform and integration',k:'Platform',svc:'Cloud & DevOps',u:'/en/services/cloud-devops/',
+  d:'Whether AI services can plug into your core systems through APIs, on a platform that is quick to build on and can scale.',
+  cost:'Every AI feature turns into a custom integration project, which slows delivery.',
+  step:'Open governed APIs to the systems your first use case needs.',
+  ask:'Which systems would an AI feature need to read from or act on, and do they have APIs?',
+  i:'<rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01"/>',
+  Q:[
+  {t:'c',q:1,x:'How easily can a new AI service connect to your core systems?',o:[['Only through manual exports',0],['Through custom, one-off work',1],['Through APIs for some systems',3],['Through documented APIs for most systems',4]]},
+  {t:'s',q:1,x:'How quickly can a team set up an environment to build and test an AI feature?',l:['Months','Weeks','Days, with effort','Days','Hours']},
+  {t:'m',x:'Which of these are in place?',h:'Select all that apply.',o:['Cloud environments ready for AI work','An approved way to use large language models','Infrastructure defined as code','Tracking of cloud and AI usage costs']},
+  {t:'s',x:'How confident are you that your platform can scale if an AI feature takes off?',l:['Not at all','Slightly','Somewhat','Fairly','Fully']}]},
+ {n:'Engineering and delivery',k:'Delivery',svc:'Custom Software Development',u:'/en/services/custom-software-development/',
+  d:'Whether you can test, release, monitor and roll back AI the way you do other software, so pilots become products.',
+  cost:'Pilots impress in demos but stall before production.',
+  step:'Add evaluation, monitoring and a release pipeline to one pilot, and take it live.',
+  ask:'What stopped your last AI pilot from reaching production?',
+  i:'<path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/>',
+  Q:[
+  {t:'p',q:1,x:'Of the AI pilots you have started, what share now run in production?',h:'Your best estimate. If you have not started any, leave it at 0%.'},
+  {t:'c',q:1,x:'How do you check that an AI feature gives good answers?',o:[['We do not check formally',0],['People review outputs by hand',1],['Test sets for some use cases',3],['Automated evaluations on every release',4]]},
+  {t:'m',x:'Which engineering practices cover your AI work?',h:'Select all that apply.',o:['Version control for code, prompts and models','Automated build and release pipelines','Monitoring of quality, drift and cost in production','A way to roll back a model or prompt']},
+  {t:'s',x:'How well do your engineers know how to build with AI?',l:['Not at all','A few people','Some teams','Most teams','Across the board']}]},
+ {n:'AI agents',k:'Agents',svc:'Agentic AI Development',u:'/en/services/agentic-ai-development/',
+  d:'Whether you are ready for AI that acts, not just answers: mapped workflows, safe access to systems, clear limits and a full audit trail.',
+  cost:'Agents stay in demos because nobody can say what they are allowed to do.',
+  step:'Map one workflow end to end and agree where a person must approve.',
+  ask:'Which workflow would you hand to an agent first, and where must a person approve?',
+  i:'<path d="M12 8V4H8"/><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M2 14h2M20 14h2M15 13v2M9 13v2"/>',
+  Q:[
+  {t:'c',two:1,q:1,x:'Where are you with AI agents today?',o:[['Not started',0],['Experimenting',1],['One agent in production',3],['Several agents in production',4]]},
+  {t:'c',q:1,x:'Have you mapped which workflows an AI agent could run end to end?',o:[['Not yet',0],['We have ideas',1],['A few workflows mapped',3],['Mapped, with steps, systems and decision points',4]]},
+  {t:'s',x:'How clear are the rules on what an agent may do without a person approving it?',l:['Not defined','Vague','Partly','Mostly','Fully defined']},
+  {t:'m',x:'Which of these could an agent use safely today?',h:'Select all that apply.',o:['APIs that let it act in your systems','Permissions limited to the task','A log of every action it takes','A person in the loop for high-risk steps']}]},
+ {n:'Governance and adoption',k:'Adoption',svc:'AI Consulting',u:'/en/services/ai-consulting/',
+  d:'Whether there are clear rules for using AI safely, and whether people are ready and trained to work alongside it.',
+  cost:'Without clear rules and buy-in, AI use goes underground or never takes off.',
+  step:'Publish a short AI usage policy and name an owner for AI risk.',
+  ask:'What are staff allowed to put into AI tools today, and who decides?',
+  i:'<path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/>',
+  Q:[
+  {t:'c',q:1,x:'Do you have an AI policy that people actually follow?',o:[['No policy',0],['A draft or informal rules',1],['Published, but patchy in practice',2],['Published and followed',4]]},
+  {t:'s',q:1,x:'How ready are your teams to change how they work alongside AI?',l:['Resistant','Wary','Mixed','Open','Eager']},
+  {t:'m',x:'Which of these are in place?',h:'Select all that apply.',o:['Rules for what data can go into AI tools','A review of privacy, security and bias risks','Training for staff who use AI','A named owner for AI risk']},
+  {t:'s',x:'How closely do you track whether people use the AI tools you roll out?',l:['Not at all','Barely','Partly','Mostly','Closely']}]}
+];
+const STAGES=[
+ ['Exploring',0,'Interest and ideas, but no prioritised use cases or foundations yet.'],
+ ['Piloting',35,'Pilots are running. Data, integration or engineering gaps keep most of them from going live.'],
+ ['Scaling',55,'Some AI runs in production. The work now is repeatability, governance and cost.'],
+ ['AI-native',75,'AI and agents are built, run and governed like any other product.']];
+const lvl=v=>v<35?0:v<55?1:v<75?2:3;
+const FREE=/@(gmail|googlemail|yahoo|ymail|hotmail|outlook|live|msn|icloud|me|aol|proton|protonmail|zoho|gmx|mail|yandex|rediffmail)\./i;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const svg=(p,s=22)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
+
+/* ============ STATIC SECTIONS ============ */
+document.getElementById('agrid').innerHTML=AREAS.map(a=>`<div class="acard"><span class="ico">${svg(a.i)}</span><h3>${a.n}</h3><p>${a.d}</p></div>`).join('');
+document.getElementById('steps').innerHTML=STAGES.map((s,i)=>`<div class="step"><div class="lvl">${STAGES.map((_,j)=>`<i class="${j<=i?'on':''}"></i>`).join('')}</div><small>${i===0?'Below 35':i===3?'75 and above':s[1]+' to '+(STAGES[i+1][1]-1)}</small><h3>${s[0]}</h3><p>${s[2]}</p></div>`).join('');
+/* hero illustration */
+{const c=230,R=170,pt=(i,r)=>{const a=-Math.PI/2+i*Math.PI/3;return[(c+r*Math.cos(a)).toFixed(1),(c+r*Math.sin(a)).toFixed(1)]};
+ let g='';[.33,.66,1].forEach(f=>g+=`<polygon class="ln" fill="none" points="${[0,1,2,3,4,5].map(i=>pt(i,R*f).join(',')).join(' ')}"/>`);
+ [0,1,2,3,4,5].forEach(i=>{const[x,y]=pt(i,R);g+=`<line class="ln" x1="${c}" y1="${c}" x2="${x}" y2="${y}"/>`});
+ document.getElementById('artGrid').innerHTML=g;
+ document.getElementById('artDots').innerHTML=[[230,92],[352,175],[330,300],[230,350],[140,290],[120,170]].map((p,i)=>`<circle class="dt" cx="${p[0]}" cy="${p[1]}" r="6" style="animation-delay:${-i*.5}s"/>`).join('');}
+
+/* ============ STATE ============ */
+const KEY='pingala-air-v1';
+let S={};
+const fresh=()=>({step:'intro',mode:'full',name:'',a:{},email:'',consent:false,company:'',role:'',size:'',industry:'',goal:'',when2:'',ai:0,qi:0});
+const save=()=>{if(S.view)return;try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const load=()=>{try{return JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){return null}};
+const panel=document.getElementById('panel');
+const qsFor=i=>AREAS[i].Q;
+const score=(q,v)=>{if(v==null)return null;if(q.t==='s')return v;if(q.t==='c')return q.o[v][1];if(q.t==='p')return v/25;if(q.t==='m')return v.length/q.o.length*4};
+const areaScore=i=>{let sum=0,n=0;qsFor(i).forEach(q=>{const v=score(q,S.a[i+'.'+AREAS[i].Q.indexOf(q)]);if(v!=null){sum+=v;n++}});return n?sum/n/4*100:null};
+const total=()=>{const v=AREAS.map((_,i)=>areaScore(i)).filter(x=>x!=null);return v.length?Math.round(v.reduce((a,b)=>a+b,0)/v.length):0};
+const totalQ=()=>AREAS.reduce((s,_,i)=>s+qsFor(i).length,0);
+const doneQ=()=>Object.keys(S.a).filter(k=>{const[i,j]=k.split('.');return qsFor(+i).includes(AREAS[i].Q[j])}).length;
+
+/* ============ RADAR ============ */
+const radar=document.getElementById('radar');
+const drawRadar=()=>{const c=150,R=100,pt=(i,r)=>{const a=-Math.PI/2+i*Math.PI/3;return[(c+r*Math.cos(a)).toFixed(1),(c+r*Math.sin(a)).toFixed(1)]};
+ let h='<defs><linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00FCFF"/><stop offset=".55" stop-color="#2B64FC"/><stop offset="1" stop-color="#A100FE"/></linearGradient></defs>';
+ [.25,.5,.75,1].forEach(f=>h+=`<polygon points="${AREAS.map((_,i)=>pt(i,R*f).join(',')).join(' ')}" fill="none" stroke="#2B2970"/>`);
+ AREAS.forEach((a,i)=>{const[x,y]=pt(i,R);h+=`<line x1="${c}" y1="${c}" x2="${x}" y2="${y}" stroke="#2B2970"/>`;const[lx,ly]=pt(i,R+28);h+=`<text x="${lx}" y="${ly}" text-anchor="middle" dominant-baseline="middle" font-size="12" font-family="Inter,sans-serif" fill="#D8D7E8">${a.k}</text>`});
+ const vals=AREAS.map((_,i)=>areaScore(i));
+ if(vals.some(v=>v!=null)){h+=`<polygon points="${vals.map((v,i)=>pt(i,R*Math.max(.06,(v||0)/100)).join(',')).join(' ')}" fill="url(#pg)" fill-opacity=".28" stroke="url(#pg)" stroke-width="2.5" stroke-linejoin="round"/>`;
+  vals.forEach((v,i)=>{if(v!=null){const[x,y]=pt(i,R*Math.max(.06,v/100));h+=`<circle cx="${x}" cy="${y}" r="4" fill="#00FCFF"/>`}})}
+ radar.innerHTML=h;
+ const d=S.mode?doneQ():0,t=S.mode?totalQ():1;document.getElementById('prog').style.width=(d/t*100)+'%';
+ document.getElementById('legend').innerHTML=AREAS.map((a,i)=>{const v=vals[i];return `<span>${a.k}${v!=null?`<b>${Math.round(v)}</b>`:''}</span>`}).join('');
+ document.getElementById('sideT').textContent=S.view?(S.company?S.company+"'s AI readiness profile":'AI readiness profile'):S.name?`${S.name}'s AI readiness profile`:'Your AI readiness profile';
+ document.getElementById('sideP').textContent=S.mode?`${d} of ${t} questions answered`:'Fills in as you answer.'};
+
+/* ============ FLOW ============ */
+let first=true;
+const render=()=>{save();drawRadar();
+ if(!first){const r=panel.getBoundingClientRect();if(r.top<0||r.top>innerHeight*.5)panel.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})}
+ panel.classList.remove('fade');void panel.offsetWidth;panel.classList.add('fade');
+ ({intro,name,q:question,insight,g1,g2,g3,results,book,booked})[S.step]();
+ const f=panel.querySelector('input,button.opt,button.btn');if(!first&&S.step!=='intro'&&f)f.focus({preventScroll:true});first=false};
+const bind=(sel,fn)=>{const el=panel.querySelector(sel);if(el)el.onclick=fn};
+
+function intro(){const old=load();
+ panel.innerHTML=`<p class="kick">Begin</p><h2 class="q" style="font-size:clamp(26px,3vw,36px)">How ready are you to take AI into production?</h2>
+ <p class="hint" style="font-size:17px">24 questions across six areas, one at a time. About 7 minutes, and your progress is saved as you go.</p>
+ <div class="ver" style="grid-template-columns:minmax(0,1fr);max-width:460px">
+  <button class="opt rec" data-m="full"><small>ABOUT 7 MINUTES</small><b>24 questions</b><span>A detailed profile, your biggest gaps and a first step for each.</span><em>Start the assessment →</em></button>
+ </div>
+ ${old&&old.mode==='full'&&!['intro','booked'].includes(old.step)?`<div class="why">Welcome back${old.name?', '+esc(old.name):''}. <button class="link" id="resume">Continue where you left off</button></div>`:''}`;
+ panel.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{S=fresh();S.mode=b.dataset.m;S.step='name';track('readiness_start');render()});
+ bind('#resume',()=>{S=old;render()})}
+
+function name(){panel.innerHTML=`<div class="top"><span>AI readiness assessment</span><span>Getting started</span></div>
+ <h2 class="q">First, what should we call you?</h2><p class="hint">We use it to personalise your results.</p>
+ <label class="field" for="nm">First name<input id="nm" autocomplete="given-name" value="${esc(S.name)}"></label><p class="err" id="e" role="alert" hidden></p>
+ <div class="nav2"><button class="link" id="back">Back</button><button class="btn" id="go">Start the assessment</button></div>`;
+ const nm=panel.querySelector('#nm');
+ const go=()=>{if(!nm.value.trim()){const e=panel.querySelector('#e');e.hidden=false;e.textContent='Please add your first name.';nm.focus();return}S.name=nm.value.trim().slice(0,40);S.step='q';S.ai=0;S.qi=0;render()};
+ bind('#go',go);nm.onkeydown=e=>{if(e.key==='Enter')go()};bind('#back',()=>{S.step='intro';render()})}
+
+function question(){const A=AREAS[S.ai],qs=qsFor(S.ai),q=qs[S.qi],key=S.ai+'.'+A.Q.indexOf(q);let v=S.a[key];
+ let body='';
+ if(q.t==='s')body=`<div class="scale" role="radiogroup" aria-label="${esc(q.x)}">${q.l.map((l,i)=>`<button class="opt" role="radio" aria-checked="${v===i}" data-v="${i}"><b>${i+1}</b>${l}</button>`).join('')}</div>`;
+ if(q.t==='c')body=`<div class="opts ${q.two?'two':''}" role="radiogroup" aria-label="${esc(q.x)}">${q.o.map((o,i)=>`<button class="opt" role="radio" aria-checked="${v===i}" data-v="${i}"><span class="k">${'ABCD'[i]}</span>${o[0]}</button>`).join('')}</div>`;
+ if(q.t==='p'){if(v==null)v=0;body=`<div class="pct"><output id="po">${v}%</output><input id="pr" type="range" min="0" max="100" step="5" value="${v}" aria-label="${esc(q.x)}"><div class="ends"><span>None of them</span><span>All of them</span></div></div>`}
+ if(q.t==='m'){v=v||[];body=`<div class="opts">${q.o.map((o,i)=>`<button class="opt" role="checkbox" aria-checked="${v.includes(i)}" data-v="${i}"><span class="k">✓</span>${o}</button>`).join('')}</div>`}
+ panel.innerHTML=`<div class="top"><span>${S.ai+1} of 6 · ${A.n}</span><span>Question ${S.qi+1} of ${qs.length}</span></div><h2 class="q">${q.x}</h2>${q.h?`<p class="hint">${q.h}</p>`:''}`+body+
+ `<div class="nav2"><button class="link" id="back">Back</button><button class="btn" id="next" ${v==null&&q.t!=='m'?'disabled':''}>${q.t==='m'?(v.length?'Next':'None of these, next'):'Next'}</button></div>`;
+ const next=panel.querySelector('#next');
+ const adv=()=>{if(S.qi<qs.length-1)S.qi++;else S.step='insight';render()};
+ panel.querySelectorAll('[role=radio]').forEach(b=>b.onclick=()=>{S.a[key]=+b.dataset.v;save();drawRadar();panel.querySelectorAll('[role=radio]').forEach(x=>x.setAttribute('aria-checked',x===b));next.disabled=false;setTimeout(adv,260)});
+ panel.querySelectorAll('[role=checkbox]').forEach(b=>b.onclick=()=>{const i=+b.dataset.v,arr=S.a[key]||[];const n=arr.includes(i)?arr.filter(x=>x!==i):[...arr,i];S.a[key]=n;b.setAttribute('aria-checked',n.includes(i));next.textContent=n.length?'Next':'None of these, next';drawRadar();save()});
+ if(q.t==='p'){const pr=panel.querySelector('#pr'),po=panel.querySelector('#po');S.a[key]=v;drawRadar();pr.oninput=()=>{po.textContent=pr.value+'%';S.a[key]=+pr.value;drawRadar();save()}}
+ next.onclick=()=>{if(q.t==='m'&&!S.a[key])S.a[key]=[];adv()};
+ bind('#back',()=>{if(S.qi>0)S.qi--;else if(S.ai>0){S.ai--;S.step='insight'}else S.step='name';render()})}
+
+function insight(){const v=areaScore(S.ai),A=AREAS[S.ai];
+ const msg=v<35?'This is a clear gap today.':v<55?'Some foundations exist, with room to grow.':v<75?'A solid base to build on.':'A real strength.';
+ panel.innerHTML=`<div class="top"><span>${S.ai+1} of 6 complete</span><span>${A.n}</span></div>
+ <p class="kick">${esc(S.name)}, here is your read</p><h2 class="q">${A.n}: <span style="color:var(--bd)">${STAGES[lvl(v)][0]}</span></h2>
+ <div class="bar" style="height:12px;margin-top:22px"><i style="width:${Math.round(v)}%"></i></div>
+ <p style="font-size:18px;margin-top:18px">${msg} ${v<55?A.cost:''}</p>
+ <div class="nav2"><button class="link" id="back">Back</button><button class="btn" id="go">${S.ai<5?'Continue to '+AREAS[S.ai+1].n.toLowerCase():'See what comes next'}</button></div>`;
+ bind('#back',()=>{S.step='q';S.qi=qsFor(S.ai).length-1;render()});
+ bind('#go',()=>{if(S.ai===1)S.step='g1';else if(S.ai===3)S.step='g2';else if(S.ai===5)S.step='g3';else{S.ai++;S.qi=0;S.step='q'}render()})}
+
+const contGate=()=>{S.ai++;S.qi=0;S.step='q';render()};
+const chipGroup=(id,label,opts,cur)=>`<div class="chips" role="group" aria-label="${label}" id="${id}">${opts.map(o=>`<button class="chip" aria-pressed="${cur===o}" data-v="${esc(o)}">${esc(o)}</button>`).join('')}</div>`;
+const bindChips=(id,set)=>panel.querySelectorAll('#'+id+' .chip').forEach(b=>b.onclick=()=>{const on=b.getAttribute('aria-pressed')!=='true';panel.querySelectorAll('#'+id+' .chip').forEach(x=>x.setAttribute('aria-pressed',on&&x===b));set(on?b.dataset.v:'')});
+
+function g1(){panel.innerHTML=`<div class="top"><span>Two areas done</span><span>Save your progress</span></div>
+ <h2 class="q">What is your work email, ${esc(S.name)}?</h2>
+ <div class="why">Your results appear on screen at the end, with a link you can copy to keep them.</div>
+ <label class="field" for="em">Business email<input id="em" type="email" autocomplete="email" value="${esc(S.email)}" placeholder="name@company.com"></label>
+ <label class="consent"><input type="checkbox" id="cs" ${S.consent?'checked':''}><span>Pingala Software may contact me about my results. See our <a href="/en/privacy/">privacy policy</a>.</span></label>
+ <p class="err" id="e" role="alert" hidden></p>
+ <div class="nav2"><button class="link" id="back">Back</button><button class="btn" id="go">Continue</button></div>`;
+ const em=panel.querySelector('#em');
+ bind('#back',()=>{S.step='insight';render()});
+ bind('#go',()=>{const e=panel.querySelector('#e'),v=em.value.trim();e.hidden=false;
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){e.textContent='Please enter a valid email address.';em.focus();return}
+  if(FREE.test(v)){e.textContent='Please use your work email, so we can tailor the results to your organisation.';em.focus();return}
+  if(!panel.querySelector('#cs').checked){e.textContent='Please tick the box to continue.';return}
+  S.email=v;S.consent=true;if(!S.company){const d=v.split('@')[1].split('.')[0];S.company=d.charAt(0).toUpperCase()+d.slice(1)}contGate()})}
+
+function g2(){panel.innerHTML=`<div class="top"><span>Four areas done</span><span>About your organisation</span></div>
+ <h2 class="q">Tell us a little about your organisation.</h2>
+ <div class="why">So the recommendations fit your size and role.</div>
+ <label class="field" for="co">Company name<input id="co" autocomplete="organization" value="${esc(S.company)}"></label>
+ <div class="field">Your role${chipGroup('role','Your role',['CIO or CTO','CDO or head of data','CEO or founder','Business or operations head','Other'],S.role)}</div>
+ <div class="field">Company size${chipGroup('size','Company size',['Up to 200','201–1,000','1,001–5,000','5,000+'],S.size)}</div>
+ <p class="err" id="e" role="alert" hidden></p>
+ <div class="nav2"><button class="link" id="back">Back</button><button class="btn" id="go">Continue</button></div>`;
+ bindChips('role',v=>S.role=v);bindChips('size',v=>S.size=v);
+ bind('#back',()=>{S.step='insight';render()});
+ bind('#go',()=>{const c=panel.querySelector('#co').value.trim();if(!c){const e=panel.querySelector('#e');e.hidden=false;e.textContent='Please add your company name.';return}S.company=c.slice(0,80);contGate()})}
+
+function g3(){panel.innerHTML=`<div class="top"><span>All six areas done</span><span>Last step before your results</span></div>
+ <h2 class="q">Three quick taps to sharpen your recommendations.</h2>
+ <div class="why">All optional. Skip any you prefer not to share.</div>
+ <div class="field">Industry${chipGroup('ind','Industry',['Fintech and financial services','Energy and industrial','Logistics and transportation','Technology and SaaS','Other'],S.industry)}</div>
+ <div class="field">Main AI goal${chipGroup('goal','Main AI goal',['Get a first use case live','Take pilots to production','Build AI agents','Modernise our data platform','Set up AI governance'],S.goal)}</div>
+ <div class="field">When do you want to act?${chipGroup('wh','Timeline',['This quarter','Within six months','Later','Just exploring'],S.when2)}</div>
+ <div class="nav2"><button class="link" id="back">Back</button><button class="btn" id="go">See my results</button></div>`;
+ bindChips('ind',v=>S.industry=v);bindChips('goal',v=>S.goal=v);bindChips('wh',v=>S.when2=v);
+ bind('#back',()=>{S.step='insight';render()});bind('#go',()=>{S.step='results';render()})}
+
+/* ============ SALES BRIEF + REPORT LINK (rule-based, from answers only) ============ */
+const qv=(i,j)=>S.a[i+'.'+j];
+const ansOf=(i,j)=>{const q=AREAS[i].Q[j],a=qv(i,j);if(a==null)return null;if(q.t==='s')return q.l[a];if(q.t==='c')return q.o[a][0];if(q.t==='p')return a+'%';return a.length?a.map(x=>q.o[x]).join('; '):'None of these'};
+function evid(i){const out=[];AREAS[i].Q.forEach((q,j)=>{if(!qsFor(i).includes(q))return;const v=score(q,qv(i,j));if(v!=null&&v<=2&&out.length<2)out.push(q.x.replace(/\?$/,'')+': '+ansOf(i,j))});return out}
+function reads(){const r=[],a=qv;
+ if(a(3,0)!=null&&a(3,0)<=20)r.push(`About ${a(3,0)}% of AI pilots have reached production.`);
+ if(a(0,1)!=null&&a(0,1)<=1)r.push('AI use cases are not yet prioritised with owners and measures.');
+ if(a(1,1)!=null&&a(1,1)<=1)r.push('Core business data is not yet trusted enough to build on.');
+ if(a(2,0)!=null&&a(2,0)<=1)r.push('AI services can reach core systems only through exports or one-off work.');
+ if(a(3,1)!=null&&a(3,1)<=1)r.push('AI outputs are not tested systematically before release.');
+ if(a(4,1)!=null&&a(4,1)<=1)r.push('No workflows have been mapped for AI agents yet.');
+ if(a(5,0)!=null&&a(5,0)<=1)r.push('There is no AI policy that people follow.');
+ return r.slice(0,3)}
+function brief(){const T=total(),vals=AREAS.map((_,i)=>({i,v:areaScore(i)})).filter(o=>o.v!=null);
+ const gaps=[...vals].sort((a,b)=>a.v-b.v).slice(0,3),top=[...vals].sort((a,b)=>b.v-a.v)[0];
+ const svcs=[...new Set(gaps.slice(0,2).map(g=>AREAS[g.i].svc))];
+ const entry=T>=75?'an architecture review of the current AI programme':gaps.some(g=>g.i===3||g.i===4)?'a pilot-to-production review':'an AI readiness and use-case workshop';
+ const prio=S.phone?'Hot: asked for a call':S.when2==='This quarter'?'Hot: wants to act this quarter':T<55?'Warm: clear gaps':T<75?'Warm: targeted support':'Nurture: already advanced';
+ return{T,stage:STAGES[lvl(T)][0],prio,gaps:gaps.map(g=>({n:AREAS[g.i].n,v:Math.round(g.v),ev:evid(g.i),q:AREAS[g.i].ask})),strength:top&&top.v>=55?{n:AREAS[top.i].n,v:Math.round(top.v)}:null,read:reads(),svcs,entry}}
+const ctx=()=>`Goal: ${S.goal||'not given'}. Timeline: ${S.when2||'not given'}. Industry: ${S.industry||'not given'}. Size: ${S.size||'not given'}. Role: ${S.role||'not given'}.`;
+function reportURL(team){const tok=[];AREAS.forEach((A,i)=>A.Q.forEach((q,j)=>{const v=qv(i,j);tok.push(v==null?'-':Array.isArray(v)?'m'+v.reduce((b,x)=>b|1<<x,0):String(v))}));
+ const p=new URLSearchParams({m:S.mode==='full'?'f':'q',a:tok.join('.')});if(team)p.set('v','team');let L=location;try{if(parent!==window&&parent.location.host)L=parent.location}catch(e){}const base=L.origin+L.pathname+'#report?';
+ if(team)[['c',(S.company||'').slice(0,40)],['g',S.goal],['w',S.when2],['s',S.size],['i',S.industry],['o',S.role]].forEach(([k,v])=>{if(v){p.set(k,v);if((base+p).length>255)p.delete(k)}});
+ return base+p}
+function briefText(){const B=brief(),L=[];
+ L.push('PRIORITY: '+B.prio);
+ L.push('SUMMARY: '+B.T+'/100, '+B.stage+'. '+ctx());
+ L.push('SCORES BY AREA:\n'+AREAS.map((A,i)=>{const v=areaScore(i);if(v==null)return null;const n=Math.round(v/10);return '▰'.repeat(n)+'▱'.repeat(10-n)+'  '+Math.round(v)+'  '+A.n}).filter(Boolean).join('\n'));
+ L.push('BIGGEST GAPS: '+B.gaps.map((g,k)=>(k+1)+') '+g.n+' ('+g.v+'/100)'+(g.ev.length?': '+g.ev.join('; '):'')).join('  '));
+ if(B.strength)L.push('STRENGTH: '+B.strength.n+' ('+B.strength.v+'/100).');
+ if(B.read.length)L.push('OUR READ: '+B.read.join(' '));
+ L.push('RECOMMENDED: start with '+B.entry+', then '+B.svcs.join(' and ')+'.');
+ L.push('ASK ON THE FIRST CALL: '+B.gaps.map((g,k)=>(k+1)+') '+g.q).join('  '));
+ return L.join('\n\n')}
+function briefHTML(){const B=brief();return `<div class="brief">
+ <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap"><p class="kick" style="margin:0">Sales brief · internal</p><button class="link noprint" id="pr" style="min-height:auto">Save as PDF</button></div>
+ <p><b>${esc(B.prio)}</b></p><p>${B.T}/100, ${B.stage}. ${esc(ctx())}</p>
+ <div><h4>Biggest gaps</h4><ol>${B.gaps.map(g=>`<li><b>${g.n} (${g.v}/100)</b>${g.ev.length?'<br>'+g.ev.map(esc).join('<br>'):''}</li>`).join('')}</ol></div>
+ ${B.strength?`<div><h4>Strength</h4><p>${B.strength.n} (${B.strength.v}/100)</p></div>`:''}
+ ${B.read.length?`<div><h4>Our read</h4><ul>${B.read.map(r=>`<li>${esc(r)}</li>`).join('')}</ul></div>`:''}
+ <div><h4>Recommended</h4><p>Start with ${B.entry}, then ${B.svcs.join(' and ')}.</p></div>
+ <div><h4>Ask on the first call</h4><ol>${B.gaps.map(g=>`<li>${esc(g.q)}</li>`).join('')}</ol></div>
+ <p class="foot">Generated from the visitor's own answers. Their results follow, exactly as they saw them.</p></div>`}
+function loadReport(h){const p=new URLSearchParams(h.slice(h.indexOf('?')+1)),t=(p.get('a')||'').split('.');let k=0;
+ S=fresh();S.view=true;S.team=p.get('v')==='team';S.mode='full';S.company=p.get('c')||'';S.role=p.get('o')||'';S.size=p.get('s')||'';S.industry=p.get('i')||'';S.goal=p.get('g')||'';S.when2=p.get('w')||'';
+ AREAS.forEach((A,i)=>A.Q.forEach((q,j)=>{const v=t[k++];if(!v||v==='-')return;if(v[0]==='m'){const b=+v.slice(1);S.a[i+'.'+j]=q.o.map((_,x)=>x).filter(x=>b>>x&1)}else{const n=+v;if(!isNaN(n))S.a[i+'.'+j]=n}}));
+ S.step='results'}
+function ansText(){const L=[];AREAS.forEach((A,i)=>{const v=areaScore(i);L.push(A.n+': '+(v==null?'n/a':Math.round(v)+'/100, '+STAGES[lvl(v)][0]));
+ qsFor(i).forEach(q=>{const j=A.Q.indexOf(q);L.push('- '+q.x+' '+(ansOf(i,j)??'(skipped)'))});L.push('')});return L.join('\n')}
+
+/* Lead report for Zoho (plain text: customer insight + requirements) */
+function reportText(kind){const B=brief(),T=B.T,L=[],line='----------------------------------------',vals=AREAS.map((A,i)=>({A,v:areaScore(i)})).filter(o=>o.v!=null);
+ const sorted=[...vals].sort((a,b)=>b.v-a.v),need=T<35?'Foundations first: prioritised use cases and data they can trust.':T<55?'An engineering partner to take pilots live: integration, testing and release practice.':T<75?'Targeted support to close two or three gaps so AI can scale with less risk and cost.':'An outside review of architecture, agents and cost.';
+ const d=new Date().toLocaleString('en-GB',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'});
+ L.push(kind==='call'?'AI READINESS ASSESSMENT - CALL REQUESTED':'AI READINESS ASSESSMENT - NEW LEAD');
+ L.push('Priority: '+B.prio+'   |   Submitted: '+d);
+ L.push('');L.push('1. CUSTOMER INSIGHT');L.push(line);
+ L.push('Contact: '+(S.name||'-')+(S.role?', '+S.role:'')+(S.company?' at '+S.company:''));
+ L.push('Email: '+(S.email||'-')+(S.phone?'   |   Phone: '+S.phone+(S.when?' (best time: '+S.when.toLowerCase()+')':''):''));
+ L.push('Organisation: '+(S.industry||'industry not given')+'   |   Size: '+(S.size||'not given'));
+ L.push('Readiness: '+T+'/100, stage '+B.stage);
+ L.push('');L.push('Scores by area:');
+ vals.forEach(o=>{const n=Math.round(o.v/10);L.push('  '+'#'.repeat(n)+'.'.repeat(10-n)+'  '+String(Math.round(o.v)).padStart(3)+'  '+o.A.n)});
+ if(sorted.length)L.push('Strongest: '+sorted[0].A.n+' ('+Math.round(sorted[0].v)+')   |   Weakest: '+sorted[sorted.length-1].A.n+' ('+Math.round(sorted[sorted.length-1].v)+')');
+ if(B.read.length){L.push('');L.push('Our read:');B.read.forEach(r=>L.push('  - '+r))}
+ L.push('');L.push('2. REQUIREMENTS');L.push(line);
+ L.push('AI goal: '+(S.goal||'not given'));
+ L.push('Timeline: '+(S.when2||'not given'));
+ L.push('What they need: '+need);
+ L.push('');L.push('Biggest gaps:');
+ B.gaps.forEach((g,k)=>{L.push('  '+(k+1)+'. '+g.n+' ('+g.v+'/100)');g.ev.forEach(e=>L.push('     Evidence: '+e))});
+ L.push('');L.push('Recommended start: '+B.entry+', then '+B.svcs.join(' and ')+'.');
+ L.push('');L.push('Questions for the first call:');B.gaps.forEach((g,k)=>L.push('  '+(k+1)+'. '+g.q));
+ L.push('');L.push('Full results (team only, do not forward): '+reportURL(true));
+ L.push('');L.push('3. FULL ANSWERS');L.push(line);L.push(ansText());
+ return L.join('\n')}
+/* Lead hand-off: the website defines window.pingalaLead(payload) to post into Zoho CRM. Nothing is sent if it is missing. */
+function sendLead(kind){if(typeof window.pingalaLead!=='function'||!S.email)return;const T=total();
+ try{window.pingalaLead({form:kind,link:reportURL(),name:S.name,email:S.email,company:S.company,title:S.role,phone:S.phone||'',callTime:S.when||'',score:T,stage:STAGES[lvl(T)][0],
+  areas:AREAS.map((A,i)=>{const v=areaScore(i);return A.k+' '+(v==null?'-':Math.round(v))}).join(' · '),
+  size:S.size,industry:S.industry,goal:S.goal,timeline:S.when2,report:reportURL(true),source:'AI Readiness Assessment',description:reportText(kind==='AI readiness review request'?'call':'lead')})}catch(e){}}
+
+function results(){if(S.email&&!S.sent){S.sent=true;save();sendLead('AI readiness assessment');track('readiness_complete',{score:total()});track('generate_lead',{form:'ai_readiness'})}
+ const T=total(),L=lvl(T),vals=AREAS.map((_,i)=>({i,v:areaScore(i)||0}));
+ const gaps=[...vals].sort((a,b)=>a.v-b.v).slice(0,3);const C=2*Math.PI*56;
+ const need=T<35?['Yes, and start with foundations, not models.','Prioritised use cases and data you can trust will do more for you now than any model choice.']
+  :T<55?['Yes. An engineering partner would help pilots go live.','The pieces exist, but integration, testing and release practice are holding AI back.']
+  :T<75?['Targeted support, not a rebuild.','You have a working base. Closing two or three gaps would let AI scale with less risk and cost.']
+  :['Not urgently.','You run AI like a product. An outside review can still pressure-test architecture, agents and cost.'];
+ const col=v=>v<35?'#C0262D':v<55?'#2B64FC':v<75?'#1F4FD8':'#01002A';
+ panel.innerHTML=`<div class="res">${S.team?briefHTML():''}
+ <div class="rhero"><div class="ring"><svg viewBox="0 0 132 132" width="150" height="150"><circle cx="66" cy="66" r="56" fill="none" stroke="#E4E5EE" stroke-width="12"/><circle cx="66" cy="66" r="56" fill="none" stroke="#1F4FD8" stroke-width="12" stroke-linecap="round" stroke-dasharray="${C*T/100} ${C}"/></svg><b>${T}</b></div>
+  <div><p class="kick">${S.view?'Assessment report'+(S.company?' · '+esc(S.company):''):esc(S.name)+(S.company?', '+esc(S.company):'')}</p>
+  <h2 style="font-size:clamp(26px,3vw,36px)">Your AI readiness stage: <span style="color:var(--bd)">${STAGES[L][0]}</span></h2>
+  <p class="hint">${STAGES[L][2]}</p>
+  <div class="ladder">${STAGES.map((s,i)=>`<span class="${i===L?'on':''}">${s[0]}</span>`).join('')}</div></div></div>
+ <div><h3 style="font-size:20px;margin-bottom:8px">By area</h3>${vals.map(o=>`<div class="arow"><span style="font-weight:500">${AREAS[o.i].n}</span><span class="bar"><i style="width:${Math.round(o.v)}%;background:${col(o.v)}"></i></span><em style="color:${o.v<55?'var(--bd)':'var(--ink)'}">${STAGES[lvl(o.v)][0]}</em></div>`).join('')}</div>
+ <div><h3 style="font-size:20px;margin-bottom:14px">Your three biggest gaps</h3><div class="gaps">${gaps.map((g,k)=>`<div class="gap"><small>GAP ${k+1}</small><h4 style="font-size:18px;color:var(--ink)">${AREAS[g.i].n}</h4><p><b style="color:var(--ink)">The risk:</b> ${AREAS[g.i].cost}</p><p><b style="color:var(--ink)">First step:</b> ${AREAS[g.i].step}</p></div>`).join('')}</div></div>
+ <div class="need navy"><p class="kick" style="color:var(--cyan);margin:0">Do you need an AI engineering partner?</p><h3>${need[0]}</h3><p>${need[1]}</p>
+  <p>Recommended starting point: <a href="${AREAS[gaps[0].i].u}">${AREAS[gaps[0].i].svc} →</a></p>
+  <div class="noprint" style="display:${S.view?'none':'flex'};flex-wrap:wrap;gap:12px;align-items:center;margin-top:8px"><button class="btn" id="bk">Book an AI readiness review</button><button class="link" id="cp" style="color:#B8B6D0">Copy link to my results</button><button class="link" id="again" style="color:#B8B6D0">Start again</button></div>
+  <p id="cpm" class="foot" style="color:#B8B6D0" role="status"></p></div>
+ <p class="foot">A self-assessment based on your answers, not a formal audit. ${S.email&&!S.view?'Use Copy link to my results to keep them.':''}</p>
+ </div>`;
+ bind('#pr',()=>{try{print()}catch(e){}});
+ bind('#bk',()=>{S.step='book';render()});
+ bind('#cp',async()=>{const m=panel.querySelector('#cpm');try{await navigator.clipboard.writeText(reportURL());m.textContent='Link copied.'}catch(e){m.textContent=reportURL()}});
+ bind('#again',()=>{S=fresh();try{localStorage.removeItem(KEY)}catch(e){}render()})}
+
+function book(){panel.innerHTML=`<div class="top"><span>Book an AI readiness review</span><span>${esc(S.company)}</span></div>
+ <h2 class="q">Let's go through your results, ${esc(S.name)}.</h2>
+ <div class="why">One of our engineers will come prepared with your assessment, so the first call starts with your gaps, not introductions.</div>
+ <label class="field" for="ph">Phone number<input id="ph" type="tel" autocomplete="tel" placeholder="Include your country code"></label>
+ <div class="field">Best time to call${chipGroup('when','Best time to call',['Morning','Afternoon','Evening'],S.when||'')}</div>
+ <p class="err" id="e" role="alert" hidden></p>
+ <div class="nav2"><button class="link" id="back">Back to results</button><button class="btn" id="go">Request the call</button></div>`;
+ bindChips('when',v=>S.when=v);
+ bind('#back',()=>{S.step='results';render()});
+ bind('#go',()=>{const p=panel.querySelector('#ph').value.trim();if(p.replace(/\D/g,'').length<8){const e=panel.querySelector('#e');e.hidden=false;e.textContent='Please add a phone number we can reach you on.';return}S.phone=p;sendLead('AI readiness review request');track('generate_lead',{form:'ai_readiness_call'});S.step='booked';render()})}
+
+function booked(){panel.innerHTML=`<p class="kick">Thank you, ${esc(S.name)}</p><h2 class="q">Your request has been sent.</h2>
+ <div class="why">We have your details and your results, and we will call you${S.when?' in the '+esc(S.when.toLowerCase()):''} to arrange a time.</div>
+ <div class="nav2" style="justify-content:flex-start"><button class="btn" id="res">Back to my results</button><a class="link" href="/">Go to the homepage</a></div>`;
+ bind('#res',()=>{S.step='results';render()})}
+
+
+/* ============ WEBSITE BRIDGE (when embedded in the Pingala site) ============ */
+const P=(()=>{try{return parent!==window&&parent.document?parent:null}catch(e){return null}})();
+if(P){
+ const post=()=>P.postMessage({pgH:Math.ceil(document.documentElement.scrollHeight)},'*');
+ new ResizeObserver(post).observe(document.body);addEventListener('load',post);post();
+ document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a');if(!a||e.defaultPrevented)return;const h=a.getAttribute('href')||'';if(!h.startsWith('/'))return;
+  e.preventDefault();const x=P.document.createElement('a');x.href=h;x.style.display='none';P.document.body.appendChild(x);x.click();x.remove()});
+ if(!window.pingalaLead&&typeof P.pingalaLead==='function')window.pingalaLead=d=>P.pingalaLead(d);
+}
+const track=(ev,o={})=>{try{const w=P||window;(w.dataLayer=w.dataLayer||[]).push({event:ev,tool:'ai_readiness',...o})}catch(e){}};
+/* ============ BOOT ============ */
+const start=d=>{S=d&&d.step?d:fresh();
+ const hm=(location.hash||'').slice(1);
+ if(hm.startsWith('report?'))loadReport(hm);
+ if(hm==='start'){S=fresh();S.step='name'}
+ render();
+ if(S.view)document.getElementById('app').scrollIntoView()};
+window.claude?.hot?.snapshot?.(()=>S);
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>

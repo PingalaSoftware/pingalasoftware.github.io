@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /downloads/cs/
+
+Sitemap: https://pingalasoftware.com/sitemap.xml
